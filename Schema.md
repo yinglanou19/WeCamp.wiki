@@ -1,6 +1,6 @@
 # Database Schema
 
-`users`
+### `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -12,7 +12,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-`listings`
+### `listings`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -31,7 +31,7 @@
 | created_at  | datetime  | not null                        |
 | updated_at  | datetime  | not null                        |
 
-`bookings`
+### `bookings`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -44,7 +44,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-`reviews`
+### `reviews`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
