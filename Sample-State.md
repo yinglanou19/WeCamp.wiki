@@ -1,5 +1,6 @@
 ```javascript
  {
+```javascript
 entities:{
 user:{
 "1":{
@@ -9,6 +10,6 @@ img_url:"./profile/img.jpg",
 }
 }
 }
-
+```
 }
 ```
