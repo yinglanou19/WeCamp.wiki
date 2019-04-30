@@ -1,22 +1,24 @@
 Components are organized as follows:
+
 * `Root`
    * `App`
-      * `NavBar`
+      * `NavBar` 
+         * `SearchIndex`
       * (main component) 
       *  `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer:
 
 * `/` - splash page
-* `/login` - user login page
-   * `SessionForm` 
-* `/signup` - user signup page
-   * `SessionForm` 
+   * `SessionForm` - login/signup page
+
 * `/discover` - listings index page
    * `FilterIndex`
-   * Map
-   * `SearchIndex`
+   * `Map`
    * `ListingsIndex`
+
 * `/listings/:listingId` - listing show page
-   * `ImageItems`
-* `/bookings` - shows current user's bookings
+   * `ListingShow`
+
+* `/users/:id/bookings` - shows current user's bookings
+   * `bookingsIndex`
