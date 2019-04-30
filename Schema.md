@@ -31,6 +31,8 @@
 | created_at  | datetime  | not null                        |
 | updated_at  | datetime  | not null                        |
 
+* `host_id` is a foreign key to the `users` table
+
 ### `bookings`
 
 | column name | data type | details                        |
@@ -44,23 +46,20 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* `guest_id` is a foreign key to the `users` table
+* `listing_id` is a foreign key to the `listings` table
+
 ### `reviews`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key, indexed |
-| author_id   | integer   | not null                       |
-| listing_id  | integer   | not null                       |
+| author_id   | integer   | not null, indexed              |
+| listing_id  | integer   | not null, indexed              |
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-### `listing_images`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key, indexed |
-| listing_id  | integer   | not null, indexed              |
-| img_url     | string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+* `author_id` is a foreign key to the `users` table
+* `listing_id` is a foreign key to the `listings` table
