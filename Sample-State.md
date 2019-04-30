@@ -5,12 +5,12 @@
           1:{
               id:1,
               username:"smith123",
-              img_url:"./profile/img1.jpg",
+              imgUrl:"./profile/img1.jpg",
           },
           2:{ 
               id:2,
               username:"krafter",
-              img_url:"./profile/img2.jpg",
+              imgUrl:"./profile/img2.jpg",
           }
      }
      listings:{
