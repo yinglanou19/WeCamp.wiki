@@ -14,7 +14,6 @@
 * `GET /api/listings` - fetch listings
 * `GET /api/listings/:id` - fetch listing
 * `POST /api/listings` - create a listing
-* `PATCH /api/listings/:id` - update a listing
 
 ### `bookings`
 * `GET /api/bookings` - fetch a user's bookings 
