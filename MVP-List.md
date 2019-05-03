@@ -19,12 +19,12 @@ Wecamp is a clone of HipCamp where users can explore and book campsites. Users c
  * Users can delete their bookings
  * Users can view all bookings they have
 
-## 5. Reviews (05/07/2019, 1 day)
- * Users can create a review for a listing
-
-## 6. Search Listings (05/09/2019, 2 day)
+## 5. Search Listings (05/08/2019, 2 day)
  * Users can search for listings by titles
  * Users can search for listings based on location
  * Users can apply filters on search result
+
+## 6. Reviews (05/09/2019, 1 day)
+ * Users can create a review for a listing
 
 ## 7. Production README (05/10/2019, 0.5 days)
