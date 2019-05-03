@@ -2,17 +2,10 @@
 {
   entities:{
      user:{
-          1:{
-              id:1,
-              username:"smith123",
-              imgUrl:"./profile/img1.jpg",
-          },
-          2:{ 
-              id:2,
-              username:"krafter",
-              imgUrl:"./profile/img2.jpg",
-          }
-     }
+          id:1,
+          username:"smith123",
+          imgUrl:"./profile/img1.jpg",
+     },
      listings:{
           3:{
              id:3 ,
